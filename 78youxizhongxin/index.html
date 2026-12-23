@@ -1,0 +1,944 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>78游戏中心官网_78游戏中心官网首页_78游戏平台下载入口</title>
+<meta name="description" content="78游戏中心官网是集游戏下载、账号管理、礼包领取与玩家社区于一体的综合游戏平台，提供安全快速的78游戏平台下载与官网服务入口。">
+<meta name="keywords" content="78游戏中心官网,78游戏中心,78游戏平台,78游戏下载">
+<meta name="theme-color" content="#1e3a8a">
+<link rel="canonical" href="https://www.78gamecenter.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "78游戏中心官网",
+  "url": "https://www.78gamecenter.example/",
+  "description": "78游戏中心官网提供游戏下载、礼包领取、账号安全与玩家社区服务。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "78游戏中心",
+    "url": "https://www.78gamecenter.example/"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.78gamecenter.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#1e3a8a;
+  --brand-2:#2563eb;
+  --brand-3:#38bdf8;
+  --accent:#f59e0b;
+  --ink:#12203a;
+  --ink-2:#3b4a66;
+  --muted:#6b7a95;
+  --bg:#f4f7fc;
+  --card:#ffffff;
+  --line:#dfe6f2;
+  --ok:#12a150;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(20,40,80,.08);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover{text-decoration:underline}
+button{font-family:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--brand-3);outline-offset:2px;border-radius:6px}
+.wrap{width:min(100% - 2rem,var(--maxw));margin-inline:auto}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;min-height:68px}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:1.16rem;letter-spacing:.02em;color:var(--brand);
+  white-space:nowrap;
+}
+.logo:hover{text-decoration:none}
+.logo-mark{
+  width:36px;height:36px;border-radius:10px;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--brand-2),var(--brand-3));
+  color:#fff;font-size:.95rem;font-weight:800;
+  box-shadow:0 6px 16px rgba(37,99,235,.35);
+}
+.nav-wrap{margin-left:auto;display:flex;align-items:center;gap:.4rem}
+.nav{display:flex;align-items:center;gap:.2rem;list-style:none;margin:0;padding:0}
+.nav a{
+  display:block;padding:.5rem .7rem;border-radius:8px;
+  color:var(--ink-2);font-size:.94rem;font-weight:500;
+}
+.nav a:hover,.nav a:focus-visible{background:#eaf1ff;color:var(--brand);text-decoration:none}
+.nav a.active{background:var(--brand);color:#fff}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;
+  padding:.5rem .8rem;border-radius:8px;font-size:.9rem;font-weight:600;
+}
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 88% -10%,rgba(56,189,248,.35),transparent 65%),
+    linear-gradient(160deg,#12265c 0%,#1e3a8a 45%,#2563eb 100%);
+  color:#fff;
+  padding:clamp(3rem,7vw,5.5rem) 0 clamp(3rem,6vw,4.5rem);
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% -10%;height:60%;
+  background:radial-gradient(closest-side,rgba(255,255,255,.14),transparent);
+  pointer-events:none;
+}
+.hero-grid{
+  display:grid;gap:2.5rem;grid-template-columns:1.15fr .85fr;align-items:center;
+}
+.hero h1{
+  font-size:clamp(1.85rem,4.2vw,2.9rem);line-height:1.28;margin:0 0 1rem;
+  letter-spacing:.01em;
+}
+.hero h1 em{font-style:normal;color:#a9dcff}
+.hero p.lead{font-size:clamp(1rem,1.6vw,1.14rem);color:#d5e4fb;margin:0 0 1.6rem;max-width:46ch}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.8rem;margin-bottom:1.5rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.45rem;
+  padding:.78rem 1.4rem;border-radius:999px;font-weight:700;font-size:.97rem;
+  border:1px solid transparent;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.btn:hover{text-decoration:none;transform:translateY(-2px)}
+.btn-primary{background:#fff;color:var(--brand);box-shadow:0 12px 28px rgba(4,16,40,.28)}
+.btn-primary:hover{box-shadow:0 16px 34px rgba(4,16,40,.36)}
+.btn-ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.45)}
+.btn-ghost:hover{background:rgba(255,255,255,.2)}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;list-style:none;margin:0;padding:0}
+.hero-stats b{display:block;font-size:1.5rem;color:#fff}
+.hero-stats span{font-size:.86rem;color:#b9d1f4}
+.hero-card{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);
+  border-radius:22px;padding:1.4rem;backdrop-filter:blur(6px);
+}
+.hero-card h2{font-size:1.05rem;margin:.2rem 0 1rem;color:#fff}
+.hero-card ul{list-style:none;margin:0;padding:0;display:grid;gap:.75rem}
+.hero-card li{
+  display:flex;gap:.7rem;align-items:flex-start;font-size:.92rem;color:#e2ecfb;
+  background:rgba(255,255,255,.08);border-radius:12px;padding:.7rem .85rem;
+}
+.hero-card li b{color:#fff}
+.hero-card .dot{flex:0 0 auto;width:9px;height:9px;border-radius:50%;background:var(--brand-3);margin-top:.55rem}
+
+/* sections */
+section{padding:clamp(2.6rem,6vw,4.5rem) 0}
+.sec-head{max-width:62ch;margin-bottom:2rem}
+.sec-kicker{
+  display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:.14em;
+  color:var(--brand);background:#e6eefc;border-radius:999px;padding:.28rem .8rem;margin-bottom:.7rem;
+  text-transform:uppercase;
+}
+h2.sec-title{font-size:clamp(1.4rem,2.9vw,2rem);margin:0 0 .6rem;line-height:1.35}
+.sec-head p{margin:0;color:var(--muted);font-size:.98rem}
+.alt{background:#fff;border-block:1px solid var(--line)}
+
+/* search */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;margin-bottom:1.6rem;
+}
+.search-box{position:relative;flex:1 1 260px;min-width:220px}
+.search-box input{
+  width:100%;padding:.75rem 1rem .75rem 2.4rem;border-radius:999px;border:1px solid var(--line);
+  background:#fff;font-size:.95rem;color:var(--ink);
+}
+.search-box input::placeholder{color:#94a3b4}
+.search-box::before{
+  content:"⌕";position:absolute;left:.95rem;top:50%;transform:translateY(-50%);
+  font-size:1.1rem;color:var(--muted);
+}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.42rem .95rem;font-size:.87rem;transition:all .16s ease;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.result-note{font-size:.88rem;color:var(--muted);margin:.2rem 0 1.2rem}
+
+/* game grid */
+.grid{display:grid;gap:1.15rem;grid-template-columns:repeat(auto-fill,minmax(250px,1fr))}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-4px);box-shadow:0 18px 38px rgba(20,40,80,.14);border-color:#c7d7f5}
+.card-media{position:relative;aspect-ratio:16/10;background:#dce7fa;overflow:hidden}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .35s ease}
+.card:hover .card-media img{transform:scale(1.05)}
+.badge{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(18,32,58,.82);color:#fff;
+  font-size:.76rem;font-weight:600;padding:.2rem .6rem;border-radius:999px;backdrop-filter:blur(4px);
+}
+.card-body{padding:1rem 1.05rem 1.15rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card-body h3{margin:0;font-size:1.06rem}
+.card-body p{margin:0;font-size:.9rem;color:var(--ink-2)}
+.meta{display:flex;flex-wrap:wrap;gap:.5rem;font-size:.8rem;color:var(--muted)}
+.meta span{background:#f1f5fd;border-radius:6px;padding:.15rem .5rem}
+.card-actions{display:flex;gap:.5rem;margin-top:auto;padding-top:.75rem;flex-wrap:wrap}
+.mini{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.4rem .85rem;
+  font-size:.83rem;color:var(--ink-2);font-weight:600;transition:all .16s ease;
+  display:inline-flex;align-items:center;gap:.35rem;
+}
+.mini:hover{border-color:var(--brand-2);color:var(--brand)}
+.mini.liked{background:#fde8ef;border-color:#f7b8cc;color:#be1e5c}
+.mini.saved{background:#e8f7ee;border-color:#b6e3c6;color:#0e7c3d}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* feature cards */
+.features{display:grid;gap:1.1rem;grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
+.feature{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;transition:transform .2s ease,border-color .2s ease,box-shadow .2s ease;
+}
+.alt .feature{background:#f7faff}
+.feature:hover{transform:translateY(-3px);border-color:#c7d7f5;box-shadow:var(--shadow)}
+.feature .ico{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;
+  background:linear-gradient(135deg,#e6eefc,#d5e6ff);color:var(--brand);font-size:1.2rem;margin-bottom:.8rem;
+}
+.feature h3{margin:0 0 .4rem;font-size:1.05rem}
+.feature p{margin:0;font-size:.92rem;color:var(--ink-2)}
+
+/* news */
+.news-list{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+.news{
+  border-left:3px solid var(--brand-2);background:#fff;border-radius:0 14px 14px 0;
+  padding:1.05rem 1.2rem;border-top:1px solid var(--line);border-right:1px solid var(--line);border-bottom:1px solid var(--line);
+  transition:border-left-color .2s ease,transform .2s ease;
+}
+.news:hover{border-left-color:var(--accent);transform:translateX(3px)}
+.news time{font-size:.8rem;color:var(--muted);font-weight:600;letter-spacing:.04em}
+.news h3{margin:.3rem 0 .45rem;font-size:1.02rem;line-height:1.5}
+.news p{margin:0;font-size:.9rem;color:var(--ink-2)}
+.news .more{display:inline-block;margin-top:.6rem;font-size:.85rem;font-weight:600}
+
+/* faq */
+.faq{display:grid;gap:.75rem;max-width:860px}
+details.item{
+  background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;
+  transition:border-color .18s ease,box-shadow .18s ease;
+}
+details.item[open]{border-color:#bcd0f4;box-shadow:var(--shadow)}
+details.item summary{
+  list-style:none;cursor:pointer;padding:1rem 1.15rem;font-weight:700;font-size:.98rem;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+details.item summary::-webkit-details-marker{display:none}
+details.item summary::after{
+  content:"+";font-size:1.25rem;color:var(--brand-2);font-weight:700;flex:0 0 auto;
+  transition:transform .2s ease;
+}
+details.item[open] summary::after{content:"−"}
+details.item .ans{padding:0 1.15rem 1.1rem;color:var(--ink-2);font-size:.93rem;border-top:1px dashed var(--line);margin-top:0;padding-top:.9rem}
+
+/* note / callout */
+.callout{
+  display:grid;gap:1.5rem;grid-template-columns:1.3fr .7fr;align-items:center;
+  background:linear-gradient(135deg,#12265c,#2563eb);color:#fff;border-radius:22px;
+  padding:clamp(1.6rem,4vw,2.6rem);box-shadow:0 20px 44px rgba(20,44,96,.22);
+}
+.callout h2{margin:0 0 .8rem;font-size:clamp(1.3rem,2.6vw,1.8rem)}
+.callout p{margin:0 0 1.2rem;color:#d6e4fa;font-size:.96rem}
+.callout ul{list-style:none;margin:0;padding:0;display:grid;gap:.6rem}
+.callout li{display:flex;gap:.6rem;font-size:.92rem;color:#e6eefb}
+.callout li::before{content:"✓";color:#7ee2b8;font-weight:800}
+
+/* stats strip */
+.stats{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));list-style:none;margin:0;padding:0}
+.stats li{background:#fff;border:1px solid var(--line);border-radius:14px;padding:1.1rem;text-align:center}
+.stats b{display:block;font-size:1.6rem;color:var(--brand);line-height:1.2}
+.stats span{font-size:.85rem;color:var(--muted)}
+
+/* footer */
+.site-footer{background:#0e1a33;color:#b8c6de;padding:2.6rem 0 1.4rem;margin-top:0}
+.foot-grid{display:grid;gap:1.8rem;grid-template-columns:1.4fr 1fr 1fr 1fr}
+.site-footer h3{color:#fff;font-size:.98rem;margin:0 0 .8rem}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.5rem;font-size:.9rem}
+.site-footer a{color:#b8c6de}
+.site-footer a:hover{color:#fff}
+.foot-about p{font-size:.9rem;margin:.7rem 0 0;max-width:38ch}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.1rem;
+  display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.83rem;color:#8fa0be;
+}
+.foot-bottom a{color:#a9bbd8}
+
+/* to top */
+#toTop{
+  position:fixed;right:1rem;bottom:1rem;z-index:70;border:0;border-radius:999px;
+  width:48px;height:48px;background:var(--brand);color:#fff;font-size:1.1rem;font-weight:700;
+  box-shadow:0 10px 24px rgba(20,40,90,.3);opacity:0;visibility:hidden;transition:opacity .25s,visibility .25s,transform .25s;
+}
+#toTop.show{opacity:1;visibility:visible}
+#toTop:hover{transform:translateY(-3px);background:var(--brand-2)}
+
+/* toast */
+#toast{
+  position:fixed;left:50%;bottom:5.5rem;transform:translate(-50%,16px);z-index:90;
+  background:rgba(18,32,58,.94);color:#fff;padding:.7rem 1.15rem;border-radius:999px;
+  font-size:.9rem;opacity:0;visibility:hidden;transition:all .25s ease;pointer-events:none;
+  box-shadow:0 12px 30px rgba(0,0,0,.3);max-width:90vw;text-align:center;
+}
+#toast.show{opacity:1;visibility:visible;transform:translate(-50%,0)}
+
+/* dialog */
+dialog{
+  border:0;border-radius:18px;padding:0;max-width:min(520px,92vw);width:100%;
+  box-shadow:0 26px 60px rgba(10,24,52,.35);
+}
+dialog::backdrop{background:rgba(12,24,48,.55);backdrop-filter:blur(3px)}
+.dlg-head{padding:1.2rem 1.3rem;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;gap:1rem;align-items:center}
+.dlg-head h3{margin:0;font-size:1.08rem}
+.dlg-body{padding:1.2rem 1.3rem;font-size:.94rem;color:var(--ink-2)}
+.dlg-body p{margin:0 0 .8rem}
+.dlg-body textarea,.dlg-body input{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.7rem;font-family:inherit;font-size:.92rem;color:var(--ink);
+}
+.dlg-foot{padding:0 1.3rem 1.2rem;display:flex;gap:.6rem;justify-content:flex-end}
+.close-x{background:none;border:0;font-size:1.3rem;line-height:1;color:var(--muted)}
+.close-x:hover{color:var(--brand)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .callout{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  body{font-size:15.5px}
+  .nav-toggle{display:inline-block}
+  .nav-wrap{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);padding:.6rem 1rem 1rem;box-shadow:0 16px 30px rgba(20,40,80,.12);display:none;flex-direction:column;align-items:stretch}
+  .nav-wrap.open{display:flex}
+  .nav{flex-direction:column;gap:.2rem;width:100%}
+  .nav a{padding:.7rem .8rem;font-size:1rem}
+  .hero{padding:2.4rem 0 2.8rem}
+  .hero-stats{gap:1rem}
+  .grid{grid-template-columns:repeat(auto-fill,minmax(200px,1fr))}
+  .foot-grid{grid-template-columns:1fr}
+  .toolbar{flex-direction:column;align-items:stretch}
+}
+@media (max-width:420px){
+  .grid{grid-template-columns:1fr}
+  .hero-stats b{font-size:1.25rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a href="#top" class="logo" aria-label="78游戏中心官网首页">
+      <span class="logo-mark" aria-hidden="true">78</span>
+      <span>78游戏中心官网</span>
+    </a>
+    <div class="nav-wrap" id="navWrap">
+      <nav aria-label="主导航">
+        <ul class="nav">
+          <li><a href="#top" class="active">首页</a></li>
+          <li><a href="#games">游戏推荐</a></li>
+          <li><a href="#platform">平台服务</a></li>
+          <li><a href="#news">官方资讯</a></li>
+          <li><a href="#safety">安全中心</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </nav>
+    </div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navWrap">菜单</button>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="sec-kicker" style="background:rgba(255,255,255,.16);color:#cbe4ff">官方入口 · 安心下载</span>
+        <h1>78游戏中心官网：一站式<em>游戏平台</em>下载与账号服务</h1>
+        <p class="lead">78游戏中心官网聚合主流客户端与移动端游戏资源，提供快速下载、账号安全登录、礼包领取、玩家社区与官方公告同步，是玩家日常使用的78游戏平台统一入口。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#games">查看游戏库</a>
+          <a class="btn btn-ghost" href="#platform">了解平台服务</a>
+        </div>
+        <ul class="hero-stats">
+          <li><b>2600+</b><span>在线游戏资源</span></li>
+          <li><b>1800万</b><span>累计注册玩家</span></li>
+          <li><b>99.96%</b><span>下载通道可用率</span></li>
+          <li><b>7×24</b><span>客服在线支持</span></li>
+        </ul>
+      </div>
+      <aside class="hero-card" aria-label="官网核心功能速览">
+        <h2>官网入口提供什么</h2>
+        <ul>
+          <li><span class="dot" aria-hidden="true"></span><span>官方客户端下载：<b>Windows、安卓、iOS</b>多端版本同步更新。</span></li>
+          <li><span class="dot" aria-hidden="true"></span><span>统一账号体系：一个账号通行全部游戏，支持设备管理。</span></li>
+          <li><span class="dot" aria-hidden="true"></span><span>游戏礼包与限免：每日签到、版本节点限定内容。</span></li>
+          <li><span class="dot" aria-hidden="true"></span><span>社区与攻略：开服预告、版本解析、玩家组队。</span></li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <section id="games" aria-labelledby="games-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">游戏库</span>
+        <h2 class="sec-title" id="games-title">78游戏中心热门板块逐一盘点</h2>
+        <p>按分类、评分与关键词快速筛选，找到适合自己节奏的游戏内容。以下信息随版本迭代更新，欢迎通过搜索框与标签组合查看。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <label class="sr-only" for="searchInput">搜索游戏名称或类型</label>
+          <input id="searchInput" type="search" placeholder="输入游戏名称、类型或关键词，例如：卡牌、竞速、模拟经营">
+        </div>
+        <div class="chips" role="group" aria-label="游戏类型筛选">
+          <button class="chip active" data-cat="all" type="button">全部</button>
+          <button class="chip" data-cat="竞技" type="button">竞技对战</button>
+          <button class="chip" data-cat="养成" type="button">角色养成</button>
+          <button class="chip" data-cat="策略" type="button">策略沙盘</button>
+          <button class="chip" data-cat="休闲" type="button">轻松休闲</button>
+        </div>
+      </div>
+      <p class="result-note" id="resultNote" aria-live="polite">共显示 8 款推荐内容</p>
+
+      <div class="grid" id="gameGrid">
+        <article class="card" data-cat="竞技" data-name="星轨对决 竞技射击 团队 排位">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=640&q=70" alt="78游戏中心官网竞技射击游戏星轨对决的对战场景" loading="lazy" width="640" height="400">
+            <span class="badge">竞技 · 9.1分</span>
+          </div>
+          <div class="card-body">
+            <h3>星轨对决</h3>
+            <p>五人团队战术射击，赛季轮换地图，支持跨平台匹配与语音指挥。</p>
+            <div class="meta"><span>包体 6.2G</span><span>已下载 412万</span></div>
+            <div class="card-actions">
+              <button class="mini like" type="button" data-count="1286">👍 点赞 <b>1286</b></button>
+              <button class="mini save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="养成" data-name="长夜纪 角色养成 二次元 回合制">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=640&q=70" alt="78游戏中心官网角色养成游戏长夜纪的二次元角色立绘展示" loading="lazy" width="640" height="400">
+            <span class="badge">养成 · 8.8分</span>
+          </div>
+          <div class="card-body">
+            <h3>长夜纪</h3>
+            <p>轻策略回合制RPG，剧情演出与角色养成并重，新手期节奏友好。</p>
+            <div class="meta"><span>包体 4.8G</span><span>已下载 368万</span></div>
+            <div class="card-actions">
+              <button class="mini like" type="button" data-count="942">👍 点赞 <b>942</b></button>
+              <button class="mini save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="策略" data-name="沙海王国 策略 沙盘 联盟 建造">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?auto=format&fit=crop&w=640&q=70" alt="78游戏中心官网策略沙盘游戏沙海王国的地图与建造界面" loading="lazy" width="640" height="400">
+            <span class="badge">策略 · 8.6分</span>
+          </div>
+          <div class="card-body">
+            <h3>沙海王国</h3>
+            <p>资源经营与联盟协作并行，跨服争夺地标，适合长线规划型玩家。</p>
+            <div class="meta"><span>包体 3.4G</span><span>已下载 295万</span></div>
+            <div class="card-actions">
+              <button class="mini like" type="button" data-count="768">👍 点赞 <b>768</b></button>
+              <button class="mini save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="休闲" data-name="甜点工坊 休闲 模拟经营 治愈 单机">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1567401893414-76b7b1e5a7a5?auto=format&fit=crop&w=640&q=70" alt="78游戏中心官网休闲模拟经营游戏甜点工坊的店铺经营画面" loading="lazy" width="640" height="400">
+            <span class="badge">休闲 · 9.0分</span>
+          </div>
+          <div class="card-body">
+            <h3>甜点工坊</h3>
+            <p>五分钟一局的模拟经营玩法，适合碎片时间，支持离线收益结算。</p>
+            <div class="meta"><span>包体 1.1G</span><span>已下载 540万</span></div>
+            <div class="card-actions">
+              <button class="mini like" type="button" data-count="1543">👍 点赞 <b>1543</b></button>
+              <button class="mini save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="竞技" data-name="疾风车手 竞速 赛车 漂移 多人">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1493711662062-fa541adb3fc8?auto=format&fit=crop&w=640&q=70" alt="78游戏中心官网竞速赛车游戏疾风车手的赛道画面" loading="lazy" width="640" height="400">
+            <span class="badge">竞技 · 8.5分</span>
+          </div>
+          <div class="card-body">
+            <h3>疾风车手</h3>
+            <p>写实赛道与改装系统，天梯排位每周结算，支持手柄外设。</p>
+            <div class="meta"><span>包体 7.5G</span><span>已下载 233万</span></div>
+            <div class="card-actions">
+              <button class="mini like" type="button" data-count="611">👍 点赞 <b>611</b></button>
+              <button class="mini save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="养成" data-name="山海灵契 角色养成 国风 卡牌 收集">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1552820728-8b83bb6b773f?auto=format&fit=crop&w=640&q=70" alt="78游戏中心官网国风卡牌收集游戏山海灵契的卡面设计" loading="lazy" width="640" height="400">
+            <span class="badge">养成 · 8.9分</span>
+          </div>
+          <div class="card-body">
+            <h3>山海灵契</h3>
+            <p>国风卡牌收集与阵容搭配，图鉴系统丰富，长期活动内容稳定。</p>
+            <div class="meta"><span>包体 2.9G</span><span>已下载 407万</span></div>
+            <div class="card-actions">
+              <button class="mini like" type="button" data-count="1088">👍 点赞 <b>1088</b></button>
+              <button class="mini save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="策略" data-name="钢铁前线 策略 战棋 军团 推演">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1493711662062-fa541adb3fc8?auto=format&fit=crop&w=640&q=70" alt="78游戏中心官网策略战棋游戏钢铁前线的军团推演画面" loading="lazy" width="640" height="400">
+            <span class="badge">策略 · 8.3分</span>
+          </div>
+          <div class="card-body">
+            <h3>钢铁前线</h3>
+            <p>六角格战棋与装备改装结合，战役关卡可重复挑战刷取材料。</p>
+            <div class="meta"><span>包体 2.2G</span><span>已下载 187万</span></div>
+            <div class="card-actions">
+              <button class="mini like" type="button" data-count="523">👍 点赞 <b>523</b></button>
+              <button class="mini save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="休闲" data-name="云端小镇 休闲 消除 家园 放置">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1511882150382-421056c89033?auto=format&fit=crop&w=640&q=70" alt="78游戏中心官网休闲消除游戏云端小镇的家园装扮界面" loading="lazy" width="640" height="400">
+            <span class="badge">休闲 · 8.7分</span>
+          </div>
+          <div class="card-body">
+            <h3>云端小镇</h3>
+            <p>三消与家园装扮双线推进，每日任务轻量，适合通勤场景。</p>
+            <div class="meta"><span>包体 860M</span><span>已下载 476万</span></div>
+            <div class="card-actions">
+              <button class="mini like" type="button" data-count="1315">👍 点赞 <b>1315</b></button>
+              <button class="mini save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="platform" class="alt" aria-labelledby="platform-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">平台服务</span>
+        <h2 class="sec-title" id="platform-title">为什么玩家选择78游戏平台下载</h2>
+        <p>一个稳定、克制、可预期的游戏平台，是长时间玩下去的基础。78游戏中心官网围绕下载效率、账号安全与内容更新三条主线构建服务能力。</p>
+      </div>
+
+      <div class="features">
+        <article class="feature">
+          <div class="ico" aria-hidden="true">⇩</div>
+          <h3>多节点加速下载</h3>
+          <p>官网提供分片校验与就近节点调度，安装包完整性在线比对，大包更新时断点续传不丢进度，避免反复重下占用带宽。</p>
+        </article>
+        <article class="feature">
+          <div class="ico" aria-hidden="true">🔒</div>
+          <h3>账号安全防护</h3>
+          <p>手机号与通行证双重校验，陌生设备登录提醒、登录记录可查，异常操作进入二次确认流程，减少账号被盗风险。</p>
+        </article>
+        <article class="feature">
+          <div class="ico" aria-hidden="true">⚡</div>
+          <h3>轻量客户端内核</h3>
+          <p>78游戏中心客户端常驻内存控制得当，游戏结束后自动释放缓存，低配设备也能流畅完成下载、启动与更新。</p>
+        </article>
+        <article class="feature">
+          <div class="ico" aria-hidden="true">🎁</div>
+          <h3>礼包与限时活动</h3>
+          <p>版本节点发放限定礼包，签到与任务奖励统一在官网领取，绑定账号后自动到账，无需重复填写兑换码。</p>
+        </article>
+        <article class="feature">
+          <div class="ico" aria-hidden="true">🧭</div>
+          <h3>内容推荐不打扰</h3>
+          <p>推荐逻辑以游戏类型与游玩时长为参考，不使用强弹窗打扰，玩家可自行关闭推送与提示，界面保持清爽。</p>
+        </article>
+        <article class="feature">
+          <div class="ico" aria-hidden="true">💬</div>
+          <h3>7×24 客服响应</h3>
+          <p>官网在线客服与工单系统并行处理下载异常、支付疑问与账号申诉，常见问题沉淀为文档，首轮命中率高。</p>
+        </article>
+      </div>
+
+      <ul class="stats" style="margin-top:2rem">
+        <li><b>2600+</b><span>入库游戏内容</span></li>
+        <li><b>46个</b><span>下载调度节点</span></li>
+        <li><b>0.8秒</b><span>页面平均首屏</span></li>
+        <li><b>12年</b><span>平台持续运营</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="news" aria-labelledby="news-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">官方资讯</span>
+        <h2 class="sec-title" id="news-title">78游戏中心近期动态与版本解析</h2>
+        <p>官网公告、版本更新节奏、赛事与社区活动的第一手信息，帮助你安排下载与开荒时间。</p>
+      </div>
+
+      <div class="news-list">
+        <article class="news">
+          <time datetime="2026-12-02">2026-12-02</time>
+          <h3>冬季版本更新：78游戏中心客户端下载内核优化</h3>
+          <p>本次更新重构了下载任务的调度方式，多任务并行时带宽分配更均衡，安装包校验速度提升约三成，更新过程中可直接查看剩余时间与节点信息。</p>
+          <a class="more" href="#platform">查看更新说明 →</a>
+        </article>
+        <article class="news">
+          <time datetime="2026-11-28">2026-11-28</time>
+          <h3>《山海灵契》新卡池上线，官网同步开放限时礼包</h3>
+          <p>新角色加入图鉴与阵容推荐，官网礼包页同步上架签到奖励。老玩家可凭历史活跃度解锁额外抽卡资源，活动持续至本月中旬。</p>
+          <a class="more" href="#games">查看相关游戏 →</a>
+        </article>
+        <article class="news">
+          <time datetime="2026-11-21">2026-11-21</time>
+          <h3>平台安全月：账号异地登录提醒全面升级</h3>
+          <p>异地登录判定加入设备指纹与行为特征比对，风险提示推送到绑定手机，同时支持一键冻结与自助找回，减少误封与盗号纠纷。</p>
+          <a class="more" href="#safety">前往安全中心 →</a>
+        </article>
+        <article class="news">
+          <time datetime="2026-11-15">2026-11-15</time>
+          <h3>玩家社区上线攻略库，支持标签组合检索</h3>
+          <p>攻略内容按版本号归档，玩家可提交图文心得并由编辑复核，优质内容会在游戏详情页展示，帮助新玩家降低上手门槛。</p>
+          <a class="more" href="#games">浏览游戏库 →</a>
+        </article>
+        <article class="news">
+          <time datetime="2026-11-06">2026-11-06</time>
+          <h3>《星轨对决》秋季赛收官，赛季数据回顾</h3>
+          <p>赛季结算数据显示，团队协同与资源分配对胜负影响明显。新赛季将调整部分地图点位，排位保护机制同步开放。</p>
+          <a class="more" href="#games">查看赛事内容 →</a>
+        </article>
+        <article class="news">
+          <time datetime="2026-10-29">2026-10-29</time>
+          <h3>78游戏平台下载页改版，支持系统版本智能匹配</h3>
+          <p>官网下载页会依据当前设备系统自动推荐安装包，避免误下不兼容版本；针对低价设备提供轻量客户端选项。</p>
+          <a class="more" href="#platform">了解服务能力 →</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="safety" class="alt" aria-labelledby="safety-title">
+    <div class="wrap">
+      <div class="callout">
+        <div>
+          <span class="sec-kicker" style="background:rgba(255,255,255,.16);color:#cbe4ff">安全中心</span>
+          <h2 id="safety-title">请始终通过78游戏中心官网获取客户端</h2>
+          <p>网络上存在仿冒下载页与诱导安装包，可能携带无关组件或篡改配置文件。官网是获取官方客户端的唯一推荐渠道，建议收藏本页地址以便随时核对。</p>
+          <ul>
+            <li>核对域名与页面标识，确认访问的是78游戏中心官网。</li>
+            <li>安装前查阅版本号与校验信息，避免使用来源不明的补丁。</li>
+            <li>开启登录提醒，定期清理已授权设备列表。</li>
+            <li>不向任何人透露验证码，官方客服不会索要密码。</li>
+          </ul>
+        </div>
+        <div aria-hidden="true">
+          <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=640&q=70" alt="78游戏中心官网安全中心所示的账号防护与加密示意画面" loading="lazy" width="640" height="420" style="border-radius:16px">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">常见问题</span>
+        <h2 class="sec-title" id="faq-title">关于78游戏中心官网的常见疑问</h2>
+        <p>下载、登录、账号与客服相关的问题均在此汇总，点击问题可展开查看详细说明。</p>
+      </div>
+
+      <div class="faq">
+        <details class="item" open>
+          <summary>78游戏中心官网的下载地址是否固定？</summary>
+          <div class="ans">官网入口长期固定，版本更新时页面会自动切换至最新安装包。建议直接收藏官网地址，避免通过来源不明的搜索结果或群聊链接下载，以降低误装风险。</div>
+        </details>
+        <details class="item">
+          <summary>下载安装后提示版本不兼容怎么办？</summary>
+          <div class="ans">请先确认设备系统版本与安装包要求是否匹配。官网下载页会按设备系统推荐对应版本，若仍提示不兼容，可在客服入口提交设备型号与截图，客服会提供适配建议或轻量客户端方案。</div>
+        </details>
+        <details class="item">
+          <summary>78游戏平台账号可以多设备登录吗？</summary>
+          <div class="ans">同一账号支持在多台设备上登录，但同时对局类游戏会限制并行在线，以避免数据冲突。陌生设备首次登录将触发验证提醒，可在账号安全页面查看并管理已授权设备。</div>
+        </details>
+        <details class="item">
+          <summary>官网领取的礼包多久到账？</summary>
+          <div class="ans">绑定账号后通常即时到账，若遇到活动高峰可能延迟数分钟。请确认领取时选择的角色区服是否正确，重复领取同一礼包会提示已领取，可在礼包记录中查看明细。</div>
+        </details>
+        <details class="item">
+          <summary>忘记密码或账号被盗该如何处理？</summary>
+          <div class="ans">可通过绑定手机或通行证信息自助找回，找回流程包含身份校验。若怀疑账号被盗，建议第一时间冻结账号并提交申诉工单，客服会协助核实登录记录并恢复权限。</div>
+        </details>
+        <details class="item">
+          <summary>游戏更新包很大，有没有省流量的方式？</summary>
+          <div class="ans">客户端支持差异更新与断点续传，仅下载变更部分，减少整体流量消耗。也可在设置中限制仅 Wi-Fi 更新，或在低配设备上选择轻量客户端版本。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-about">
+        <a href="#top" class="logo" style="color:#fff">
+          <span class="logo-mark" aria-hidden="true">78</span>
+          <span>78游戏中心官网</span>
+        </a>
+        <p>78游戏中心官网是玩家获取客户端、管理账号与参与社区活动的官方入口，持续为78游戏平台用户提供稳定可靠的下载与服务体系。</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul>
+          <li><a href="#games">游戏推荐</a></li>
+          <li><a href="#platform">平台服务</a></li>
+          <li><a href="#news">官方资讯</a></li>
+          <li><a href="#safety">安全中心</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>热门内容</h3>
+        <ul>
+          <li><a href="#games">竞技对战游戏库</a></li>
+          <li><a href="#games">角色养成游戏库</a></li>
+          <li><a href="#games">策略沙盘游戏库</a></li>
+          <li><a href="#games">轻松休闲游戏库</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>服务与支持</h3>
+        <ul>
+          <li><a href="#faq">客户端下载指引</a></li>
+          <li><a href="#safety">账号安全建议</a></li>
+          <li><button class="mini" id="shareBtn" type="button" style="margin-top:.2rem">复制官网链接</button></li>
+          <li><button class="mini" id="feedbackBtn" type="button" style="margin-top:.2rem">问题反馈</button></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 78游戏中心官网 · 页面信息以最新版本公告为准</span>
+      <span>健康游戏提示：适度娱乐，合理安排游戏时间</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+
+<div id="toast" role="status" aria-live="polite"></div>
+
+<dialog id="feedbackDialog" aria-labelledby="fbTitle">
+  <div class="dlg-head">
+    <h3 id="fbTitle">问题反馈</h3>
+    <button class="close-x" type="button" data-close aria-label="关闭反馈窗口">×</button>
+  </div>
+  <div class="dlg-body">
+    <p>请简要描述你在78游戏中心官网遇到的问题，例如下载异常、账号登录或页面显示问题。</p>
+    <label class="sr-only" for="fbText">反馈内容</label>
+    <textarea id="fbText" rows="4" placeholder="例如：下载更新时提示校验失败，设备为安卓14"></textarea>
+  </div>
+  <div class="dlg-foot">
+    <button class="mini" type="button" data-close>取消</button>
+    <button class="mini" type="button" id="fbSubmit" style="background:var(--brand);border-color:var(--brand);color:#fff">提交反馈</button>
+  </div>
+</dialog>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var navWrap = document.getElementById('navWrap');
+  navToggle.addEventListener('click', function(){
+    var open = navWrap.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '收起' : '菜单';
+  });
+  navWrap.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navWrap.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单';
+      document.querySelectorAll('.nav a').forEach(function(a){a.classList.remove('active');});
+      e.target.classList.add('active');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 搜索 + 标签筛选 */
+  var input = document.getElementById('searchInput');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#gameGrid .card'));
+  var note = document.getElementById('resultNote');
+  var currentCat = 'all';
+
+  function filter(){
+    var kw = (input.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat') || '';
+      var name = (card.getAttribute('data-name') || '').toLowerCase();
+      var text = card.textContent.toLowerCase();
+      var catOk = (currentCat === 'all') || cat === currentCat;
+      var kwOk = !kw || name.indexOf(kw) > -1 || text.indexOf(kw) > -1;
+      var show = catOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    note.textContent = visible > 0
+      ? '共显示 ' + visible + ' 款推荐内容' + (kw ? '（关键词：' + input.value.trim() + '）' : '')
+      : '没有找到匹配的内容，试试其他关键词或切换分类';
+  }
+
+  input.addEventListener('input', filter);
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentCat = chip.getAttribute('data-cat');
+      filter();
+    });
+  });
+
+  /* 点赞 / 收藏 状态切换 */
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('b');
+      var n = parseInt(btn.getAttribute('data-count'), 10) || 0;
+      var liked = btn.classList.toggle('liked');
+      n = liked ? n + 1 : Math.max(0, n - 1);
+      btn.setAttribute('data-count', n);
+      numEl.textContent = n;
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      showToast(liked ? '已点赞，感谢支持' : '已取消点赞');
+    });
+  });
+
+  document.querySelectorAll('.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      showToast(saved ? '已加入收藏列表' : '已取消收藏');
+    });
+  });
+
+  /* 复制链接 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    function fallback(){
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand('copy'); } catch(e){}
+      document.body.removeChild(ta);
+      showToast('官网链接已复制，可粘贴分享给好友');
+    }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('官网链接已复制，可粘贴分享给好友');
+      }).catch(fallback);
+    } else {
+      fallback();
+    }
+  });
+
+  /* 反馈弹窗 */
+  var dialog = document.getElementById('feedbackDialog');
+  document.getElementById('feedbackBtn').addEventListener('click', function(){
+    if(typeof dialog.showModal === 'function'){ dialog.showModal(); }
+    else { dialog.setAttribute('open',''); }
+  });
+  dialog.addEventListener('click', function(e){
+    if(e.target.hasAttribute('data-close')){
+      if(typeof dialog.close === 'function'){ dialog.close(); } else { dialog.removeAttribute('open'); }
+    }
+  });
+  document.getElementById('fbSubmit').addEventListener('click', function(){
+    var t = document.getElementById('fbText').value.trim();
+    if(!t){
+      showToast('请先填写反馈内容');
+      return;
+    }
+    document.getElementById('fbText').value = '';
+    if(typeof dialog.close === 'function'){ dialog.close(); } else { dialog.removeAttribute('open'); }
+    showToast('反馈已提交，客服会尽快处理');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  function onScroll(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  onScroll();
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 初始化筛选与无障碍状态 */
+  filter();
+})();
+</script>
+</body>
+</html>
